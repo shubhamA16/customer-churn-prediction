@@ -1,0 +1,12 @@
+TELECOM INSIGHTS
+
+Run from this project folder using Python 3.12:
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+
+Start on Churn Prediction. Enter customer information and usage, then select Predict churn.
+The result stays visible until the next submission. Download prediction exports the last submitted inputs and result.
+Customer Overview explores the bundled dataset. Model Insights shows saved evaluation metrics.
+
+For Streamlit Community Cloud, upload this folder's contents to GitHub, including models, dataset, reports and .streamlit.
+Choose app.py as the entry point. Keep the dependency versions in requirements.txt.
