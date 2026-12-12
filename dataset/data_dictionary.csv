@@ -1,0 +1,40 @@
+column,definition
+customer_id,unique customer key; not a real telecom subscriber ID.
+snapshot_date,Date at which a churn prediction is made.
+operator_segment,Fictional operator segment (Operator_A-D); not actual Jio/Airtel records.
+telecom_circle,Indian telecom circle-style geography used for segmentation.
+state,Indian state/region assigned to the simulated customer.
+gender,Demographic category.
+age_group,Simulated age band.
+urbanicity,"Urban, semi-urban or rural profile."
+device_type,Simulated device category.
+network_type,Simulated network access category.
+tenure_months,Months since simulated customer activation.
+sim_age_months,Age of the simulated SIM in months.
+plan_type,Simulated prepaid plan preference.
+preferred_recharge_channel,Preferred channel for recharge.
+payment_method,Typical recharge payment method.
+autopay_enabled,1 if auto-pay is enabled; otherwise 0.
+last_recharge_date,Most recent recharge date before snapshot date.
+days_since_last_recharge,Days between last recharge and snapshot date.
+expected_recharge_cycle_days,Estimated typical recharge interval.
+recharge_count_30d,Successful recharge count in the 30 days before snapshot.
+recharge_count_90d,Successful recharge count in the 90 days before snapshot.
+total_recharge_amount_30d_inr,Total simulated recharge amount in prior 30 days (INR).
+total_recharge_amount_90d_inr,Total simulated recharge amount in prior 90 days (INR).
+average_recharge_amount_90d_inr,Average recharge amount in prior 90 days (INR).
+recharge_amount_change_pct_90d,Simulated percentage change in recharge spend versus an earlier baseline; negative means decline.
+data_usage_30d_gb,Data consumed in prior 30 days (GB).
+data_usage_90d_gb,Data consumed in prior 90 days (GB).
+outgoing_minutes_30d,Outgoing voice minutes in prior 30 days.
+incoming_minutes_30d,Incoming voice minutes in prior 30 days.
+sms_count_30d,SMS count in prior 30 days.
+night_data_usage_pct,Share of data usage during night hours (%).
+roaming_days_90d,Days with roaming activity in prior 90 days.
+vas_subscriptions,Value-added service subscription category.
+complaints_90d,Customer complaints in prior 90 days.
+network_issues_90d,Reported network issue events in prior 90 days.
+service_experience_rating_1_5,Simulated service experience rating from 1 to 5.
+churn_next_60d,Target: 1 means no successful recharge in the following 60-day outcome window; 0 means at least one recharge. Simulated label.
+outcome_window_start,"First day of the 60-day future outcome window; metadata only, do not use as a predictor."
+outcome_window_end,"Last day of the 60-day future outcome window; metadata only, do not use as a predictor."
