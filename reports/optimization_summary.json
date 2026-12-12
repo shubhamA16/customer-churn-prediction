@@ -1,0 +1,41 @@
+{
+  "selected_model": "XGBoost",
+  "decision_threshold": 0.23999999999999994,
+  "selected_parameters": {
+    "n_estimators": 250,
+    "max_depth": 2,
+    "learning_rate": 0.04,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 5,
+    "reg_lambda": 3,
+    "scale_pos_weight": 1
+  },
+  "validation_best_f1": 0.40984615384615386,
+  "test_metrics": {
+    "Accuracy": 0.7691232274815258,
+    "Precision": 0.3611365719523373,
+    "Recall": 0.4618991793669402,
+    "F1": 0.4053497942386831,
+    "ROC_AUC": 0.7223611361187483,
+    "PR_AUC": 0.3762449587829782
+  },
+  "confusion_matrix_labels": [
+    "TN",
+    "FP",
+    "FN",
+    "TP"
+  ],
+  "confusion_matrix": [
+    3457,
+    697,
+    459,
+    394
+  ],
+  "split": {
+    "train": 15984,
+    "validation": 4009,
+    "test": 5007
+  },
+  "note": "Threshold and hyperparameters selected using validation data. Final test set evaluated once after refitting on train+validation."
+}

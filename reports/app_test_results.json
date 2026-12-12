@@ -1,0 +1,14 @@
+{
+  "automated_tests_passed": true,
+  "test_count": 5,
+  "streamlit_installed_in_build_environment": false,
+  "browser_runtime_test": "not_run_streamlit_package_unavailable",
+  "checks": [
+    "Python syntax and three-page navigation",
+    "32-feature schema matches trained pipeline",
+    "Single/batch model predictions return valid probabilities",
+    "Missing VAS category is handled by saved preprocessing pipeline",
+    "Evaluation metrics and report fields are present"
+  ],
+  "note": "Model and app integration tests passed. Browser launch could not be tested because Streamlit is not installed in this environment."
+}

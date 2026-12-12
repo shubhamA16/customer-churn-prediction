@@ -1,0 +1,74 @@
+feature,importance
+num__days_since_last_recharge,0.091821775
+num__recharge_amount_change_pct_90d,0.04602235
+num__service_experience_rating_1_5,0.038650494
+num__complaints_90d,0.032990634
+num__network_issues_90d,0.030201707
+num__recharge_count_30d,0.027104842
+cat__plan_type_Daily Data,0.023329552
+num__sim_age_months,0.02127662
+num__autopay_enabled,0.021241881
+cat__urbanicity_Rural,0.020911528
+num__tenure_months,0.019562203
+num__total_recharge_amount_30d_inr,0.018402439
+cat__gender_Female,0.01827868
+cat__preferred_recharge_channel_USSD,0.01802535
+cat__network_type_4G/2G,0.016705759
+cat__preferred_recharge_channel_Website,0.01647454
+cat__age_group_45-54,0.0157078
+cat__plan_type_Voice-only,0.0150072165
+cat__urbanicity_Urban,0.014435861
+cat__operator_segment_Operator_D,0.013838326
+num__expected_recharge_cycle_days,0.013673422
+num__roaming_days_90d,0.013430651
+cat__plan_type_Monthly Unlimited,0.013315474
+cat__telecom_circle_Odisha,0.013231636
+cat__age_group_25-34,0.01235705
+num__incoming_minutes_30d,0.011943143
+num__sms_count_30d,0.01193622
+num__average_recharge_amount_90d_inr,0.011868508
+cat__age_group_55+,0.011811922
+cat__telecom_circle_West Bengal,0.011794082
+num__night_data_usage_pct,0.011472267
+num__total_recharge_amount_90d_inr,0.011463216
+cat__urbanicity_Semi-Urban,0.011366231
+cat__age_group_35-44,0.01127758
+cat__telecom_circle_Kerala,0.01121354
+cat__payment_method_Debit/Credit Card,0.011125328
+cat__payment_method_UPI,0.011097374
+cat__preferred_recharge_channel_Retail Store,0.010878233
+num__outgoing_minutes_30d,0.010854109
+num__data_usage_30d_gb,0.010645204
+cat__vas_subscriptions_1 service,0.010639958
+cat__device_type_4G Smartphone,0.010443126
+num__recharge_count_90d,0.010432051
+cat__telecom_circle_UP East,0.0102454405
+cat__telecom_circle_Haryana,0.010187883
+cat__payment_method_Retailer Cash,0.010022404
+cat__plan_type_Data Add-on Heavy,0.009980791
+cat__telecom_circle_Andhra Pradesh,0.009937665
+cat__plan_type_Weekly,0.009903676
+cat__telecom_circle_Rajasthan,0.009894745
+cat__telecom_circle_MP,0.009661075
+num__data_usage_90d_gb,0.0095945485
+cat__operator_segment_Operator_C,0.009589137
+cat__gender_Male,0.0095829675
+cat__payment_method_Auto-pay,0.009386476
+cat__device_type_5G Smartphone,0.008939413
+cat__telecom_circle_Delhi,0.008898036
+cat__network_type_5G,0.008836645
+cat__age_group_18-24,0.008470819
+cat__telecom_circle_Bihar,0.00814699
+cat__network_type_4G,0.008095042
+cat__preferred_recharge_channel_App,0.007851016
+cat__payment_method_Wallet,0.007656256
+cat__telecom_circle_Gujarat,0.007512841
+cat__telecom_circle_Punjab,0.0072566182
+cat__operator_segment_Operator_B,0.006807007
+cat__telecom_circle_Tamil Nadu,0.005282648
+cat__operator_segment_Operator_A,0.0
+cat__telecom_circle_Karnataka,0.0
+cat__telecom_circle_Maharashtra,0.0
+cat__gender_Other/Not specified,0.0
+cat__device_type_Feature Phone,0.0
+cat__vas_subscriptions_2+ services,0.0

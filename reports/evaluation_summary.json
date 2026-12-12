@@ -1,0 +1,30 @@
+{
+  "selected_model": "XGBoost",
+  "decision_threshold": 0.22999999999999995,
+  "train_rows": 15984,
+  "validation_rows": 4009,
+  "test_rows": 5007,
+  "test_start_date": "2025-12-28",
+  "test_end_date": "2026-06-30",
+  "confusion_matrix_labels": [
+    "TN",
+    "FP",
+    "FN",
+    "TP"
+  ],
+  "confusion_matrix": [
+    3381,
+    773,
+    441,
+    412
+  ],
+  "metrics": {
+    "Threshold (validation)": 0.22999999999999995,
+    "Accuracy": 0.7575394447773117,
+    "Precision": 0.34767932489451475,
+    "Recall": 0.48300117233294254,
+    "F1": 0.4043179587831207,
+    "ROC_AUC": 0.7213636371333214,
+    "PR_AUC": 0.36989849396594304
+  }
+}
